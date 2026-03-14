@@ -1,0 +1,13 @@
+beautifulsoup4
+biopython
+fastapi
+fastmcp
+httpx
+jinja2
+openai
+pandas
+python-docx
+requests
+starlette
+uvicorn
+weasyprint

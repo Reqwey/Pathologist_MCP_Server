@@ -1,0 +1,4 @@
+.DS_Store
+DatasetGetter/webpath_data
+DatasetGetter/enriched_kb
+**/__pycache__/**

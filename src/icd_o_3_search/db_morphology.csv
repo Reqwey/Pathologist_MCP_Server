@@ -1,0 +1,206 @@
+code,term,reportable,remarks
+8033/3,Sarcomatoid salivary duct carcinoma,Yes,New related term
+8044/3,"SMARCB1-deficient sinonasal carcinoma
+SMARCB1-deficient sinonasal adenocarcinoma
+SMARCA4-deficient sinonasal carcinoma",Yes,New related term for nasal cavity and paranasal cavity
+8051/3,Carcinoma cuniculatum,Yes,New related term
+8070/0,Low-grade squamous intraepithelial lesion,No,Non-reportable. Replaces grade 2/II neoplasms
+8070/3,"Nasopharyngeal carcinoma
+Hybrid verrucous carcinoma",Yes,"New related term for nasopharyngeal sites New related term for hypopharyngeal, laryngeal, tracheal, parapharyngeal sites"
+8072/3,DRK::AFF2 squamous cell carcinoma,Yes,New related term for nasal cavity and paranasal sinuses
+8082/3,Sinonasal lymphoepithelial carcinoma,Yes,New related term
+8085/0,"HPV-associated oral epithelial dysplasia, low grade",No,Non-reportable
+8085/2,"HPV-associated oral epithelial dysplasia, high grade",Yes,"Valid for the following sites only: C020-C023, C028, C029, C030, C031, C039, C040, C041, C048, C049, C050- C052, C058, C059, C060-C062, C068, C069"
+8085/3,HPV-associated squamous cell carcinoma,Yes,Code and term now valid for nasal cavity and paranasal sinuses
+8086/3,HPV- independent squamous cell carcinoma,Yes,Code and term now valid for nasal cavity and paranasal sinuses
+8140/3,Renal cell-like sinonasal adenocarcinoma,Yes,New related term for nasal cavity and paranasal cavity
+8240/3,Middle ear neuroendocrine tumor,Yes,New related term
+8265/3,Micropapillary salivary duct carcinoma,Yes,New related term
+8290/3,Oncocytic salivary duct carcinoma,Yes,New related term
+8407/3,Sclerosing microcystic adenocarcinoma,Yes,New related term
+8420/3,Ceruminous adenoid cystic carcinoma,Yes,New related term
+8481/3,Mucin-rich salivary duct carcinoma,Yes,New related term
+8483/3,HPV-related multiphenotypic sinonasal carcinoma,Yes,New related term for nasal cavity and paranasal cavity
+8500/2,"Intercalated duct intraductal carcinoma
+Apocrine intraductal carcinoma
+Oncocytic intraductal carcinoma
+Mixed intraductal carcinoma",Yes,New related term for salivary gland New related term for salivary gland New related term for salivary gland New related term for salivary gland
+8500/3,Basal-like salivary duct carcinoma,Yes,New related term
+8525/3,"Polymorphous adenocarcinoma, conventional subtype
+Polymorphous adenocarcinoma, cribriform subtype/cribriform adenocarcinoma of salivary glands",Yes,New related term  New related term
+8900/3,Rhabdosarcoma with TFCP2 rearrangement,Yes,New related term
+9184/3,Radiation-induced osteosarcoma,Yes,New related term
+9270/3,Sclerosing odontogenic carcinoma,Yes,New related term
+9330/3,"Ameloblastic fibrodentinosarcoma
+Ameloblastic fibro-odontosarcoma",Yes,New related term New related term
+9591/3,Splenic B-cell lymphoma/leukemia with prominent nuclei,Yes,New related term
+9673/1,In situ mantle cell neoplasm,No,Non-reportable
+9673/3,"Cyclin D1-negative MCL
+Cyclin D1-positive MCL
+Leukemic non-nodal mantle cell lymphoma",Yes,New related term
+9678/3,"Fluid overload-associated large B-cell lymphoma
+Fluid-overload effusion lymphoma
+KSHV/HHV8-negative effusion-based lymphoma",Yes,New related term
+9680/3,"AIDS-related diffuse large B-cell lymphoma
+DLBCL/HGBL-MYC/BCL2 with BCL6 rearrangement
+DLBCL/HGBL-MYC/BCL2 (with or without BCL6 rearrangement) with TdT expression
+DLBCL/HGBL-MYC/BCL2 without BCL6 rearrangement
+High grade B-cell lymphoma with MYC and BCL6 rearrangement
+Immunodeficiency-associated lymphoproliferative disorders
+Primary large B-cell lymphoma of immune privileged sites
+Primary large B-cell lymphoma of the testis",Yes,New related term New related term  New related term  New related term  New related term  New related term  New related term  New related term
+9687/3,"Burkitt lymphoma, EBV-associated
+Burkitt lymphoma, EBV-negative",Yes,New related term
+9690/3,"BCL2-R-negative CD23-positive follicle centre lymphoma 
+Classic Follicular Lymphoma (cFL)
+Follicular lymphoma with a predominantly diffuse growth pattern (dFL)
+Follicular lymphoma with uncommon features
+Follicular lymphoma with unusual cytological features (uFL)
+Pediatric follicular lymphoma",Yes,New related term  New related term New related term  New related term  New related term  New related term
+9698/3,Follicular large B-cell lymphoma,Yes,New related term
+9699/3,"Primary cutaneous marginal zone lymphoma (PCMZL)
+Primary cutaneous marginal zone lymphoma, heavy chain class-switched form (IgG+, IgA+, or IgE+)
+Primary cutaneous marginal zone lymphoma, non-class-switched form (IgM+)
+Primary cutaneous marginal zone lymphoproliferative disorder",Yes,New related term  New related term  New related term   New related term
+9700/3,Hypopigmented mycosis fungoides,Yes,New related term
+9702/1,"Atypical NK-cell proliferation of the gastrointestinal tract
+Indolent clonal T-cell lymphoproliferative disorder of the gastrointestinal tract
+Indolent NK-cell lymphoproliferative disorder of the gastrointestinal tract
+Lymphomatoid gastropathy
+NK-cell enteropathy",No,Non-reportable  Non-reportable  Non-reportable  Non-reportable Non-reportable
+9702/3,"EBV-positive nodal T- and NK-cell lymphoma
+Nodal EBV+ cytotoxic T-cell lymphoma
+Nodal peripheral T-cell lymphoma, EBV+ positive 
+Nodal T follicular helper cell lymphoma, follicular type (nTFHL-F)
+Nodal T follicular helper cell lymphoma, NOS (nTFHL)
+Primary nodal EBV-positive T/NK-cell lymphoma",Yes,New related term  New related term New related term  New related term  New related term  New related term
+9705/3,"Nodal T follicular helper cell lymphoma, angioimmunoblastic type (nTFHL-AL)",Yes,New related term
+9709/3,"Primary cutaneous peripheral T-cell lymphoma, unspecified",Yes,New related term
+9712/3,"Classic intravascular (large) B-cell lymphoma (Classic IVLBCL)
+Intravascular large B-cell lymphoma, classic
+Intravascular large B-cell lymphoma, cutaneous
+Intravascular large B-cell lymphoma, hemophagocytic",Yes,New related term  New related term  New related term  New related term
+9714/3,"ALK-positive anaplastic large cell lymphoma, common
+ALK positive anaplastic large cell lymphoma, Composite 
+ALK positive anaplastic large cell lymphoma, Hodgkin like
+ALK positive anaplastic large cell lymphoma, lymphohistiocytic
+ALK positive anaplastic large cell lymphoma, small cell",Yes,New related term  New related term  New related term  New related term  New related term
+9717/3,"Enteropathy-associated T-cell lymphoma, type 1
+Enteropathy-associated T-cell lymphoma, type 2",Yes,New related term  New related term
+9718/1,"Lymphomatoid papulosis type A
+Lymphomatoid papulosis type B
+Lymphomatoid papulosis type C
+Lymphomatoid papulosis type D
+Lymphomatoid papulosis type E
+Lymphomatoid papulosis with DUSP22 locus rearrangement
+Primary mucosal CD30+ T-cell lymphoproliferative disorder",No,Non-reportable Non-reportable Non-reportable Non-reportable Non-reportable Non-reportable  Non-reportable
+9718/3,"Ocular adnexal T-cell lymphoma
+Primary mucosal CD30 positive large T-cell lymphoma",Yes,New related term
+9719/3,"EBV-positive extranodal NK/T-cell lymphoma
+NK-lymphoblastic Leukemia/lymphoma",Yes,New related term  New related term
+9725/1,"Hydroa vacciniforme lymphoproliferative disorder, classic
+Hydroa vacciniforme lymphoproliferative disorder, systemic
+Systemic chronic active EBV-positive disease",No,Non-reportable  Non-reportable  Non-reportable
+9727/1,"Mature plasmacytoid dendritic cell proliferation 
+Mature plasmacytoid dendritic cell proliferation associated with myeloid neoplasm",No,Non-reportable  Non-reportable
+9738/1,KSHV/HHV8-positive germinotropic lymphoproliferative disorder (GLPD),No,Non-reportable
+9738/3,KSHV/HHV8-positive diffuse large B-cell lymphoma,Yes,New related term
+9750/3,"ALK-positive histiocytosis
+ALK-rearranged histiocytosis
+ALK-related histiocytosis",Yes,New related term New related term New related term
+9756/3,"Langerhans cell sarcoma, Primary 
+Langerhans cell sarcoma, Secondary
+Malignant histiocytosis of Langerhans phenotype",Yes,New related term New related term New related term
+9757/3,Indeterminate dendritic cell histiocytosis,Yes,New related term
+9758/3,EBV-positive inflammatory follicular dendritic cell sarcoma,Yes,New related term
+9759/3,Fibroblastic reticular cell sarcoma,Yes,New related term
+9760/1,"IgG4-related disease
+Cold agglutinin disease",No,Non-reportable Non-reportable
+9761/3,"IgM LPL/Waldenstrom Macroglobulinemia type
+IgM-type lymphoplasmacytic lymphoma/Waldenstrom macroglobulinemia 
+Non-IgM-type lymphoplasmacytic lymphoma/Waldenstrom macroglobulinemia
+Non-IgM LPL/Waldenstrom Macroglobulinemia type",Yes,New related term  New related term   New related term   New related term
+9765/1,"IgA MGUS
+IgD MGUS
+IgE MGUS
+IgG MGUS
+Light chain MGUS
+Monoclonal gammopathy of renal significance",No,Non-reportable Non-reportable Non-reportable Non-reportable Non-reportable Non-reportable
+9766/3,EBV-positive diffuse large B-cell lymphoma,Yes,New related term
+9769/1,"Heavy chain AL amyloidosis Immunoglobulin-related amyloidosis (AL amyloidosis), NOS
+Localized AL amyloidosis",No,Non-reportable Non-reportable  Non-reportable
+9805/3,"Acute leukemia of ambiguous lineage with BCL11B rearrangement 
+Acute leukemia of ambiguous lineage with other defined genetic abnormalities
+Mixed-phenotype acute leukemia B/T 
+Mixed-phenotype acute leukemia B/T/Myeloid 
+Mixed-phenotype acute leukemia, T/megakaryocytic 
+Mixed-phenotype acute leukemia (MPAL) with ZNF384 rearrangement",Yes,New related term  New related term  New related term New related term  New related term  New related term
+9806/3,Mixed-phenotype acute leukemia  with BCR::ABL1,Yes,New related term
+9807/3,Mixed-phenotype acute leukemia with KMT2A rearrangement,Yes,New related term
+9811/3,"B-lymphoblastic leukemia/lymphoma with DUX4 rearrangement
+B-lymphoblastic leukemia/lymphoma with MEF2D rearrangement
+B-lymphoblastic leukemia/lymphoma with MYC rearrangement 
+B-lymphoblastic leukemia/lymphoma NUTM1 rearrangement
+B-lymphoblastic leukemia/lymphoma with other defined genetic alterations
+B-lymphoblastic leukemia/lymphoma with PAX5 alt
+B-lymphoblastic leukemia/lymphoma with PAX5p.P80R
+B-lymphoblastic leukemia/lymphoma with ZNF384  rearrangement",Yes,New related term  New related term  New related term  New related term  New related term  New related term  New related term  New related term
+9812/3,B-(acute) lymphoblastic leukemia/lymphoma (B-ALL) with BCR::ABL1 fusion,Yes,New related term  New related term
+9813/3,B-lymphoblastic leukemia/lymphoma with KMT2A rearrangement,Yes,New related term
+9814/3,B-lymphoblastic leukemia/lymphoma with ETV6:RUNX1 fusion,Yes,New related term
+9816/3,"B-ALL with high hypodiploidy 
+B-ALL with low hypodiploidy
+B-ALL with near-haploidy",Yes,New related term New related term New related term
+9817/3,B-lymphoblastic leukemia/lymphoma with IGH::IL3 fusion,Yes,New related term
+9818/3,B-lymphoblastic leukemia/lymphoma with TCF3::PBX1,Yes,New related term
+9819/3,"Philadelphia-like (Ph-like) B-ALL
+BCR::ABL1-like B-ALL/LBL",Yes,New related term
+9823/1,"MBL, low count or clonal B-cell expansion (CLL/SLL) type",No,Non-reportable
+9827/3,Cutaneous adult T-cell leukemia/lymphoma,Yes,New related term
+9860/0,"Clonal hematopoiesis (CH)
+Clonal hematopoiesis, age related (ARCH)
+Clonal hematopoiesis of indeterminate potential (CHIP)
+VEXAS syndrome",No,Non-reportable Non-reportable Non-reportable  Non-reportable
+9861/3,"Acute myeloid leukemia with CBFA2T3::GLIS2 fusion
+Acute myeloid leukemia with KAT6A::CREBBP fusion
+Acute myeloid leukemia with DEK::NUP214 fusion
+Acute myeloid leukemia with FUS::ERG fusion
+Acute myeloid leukemia with MNX1::ETV6 fusion
+Acute myeloid leukemia with NPM1::MLF1 fusion
+Acute myeloid leukemia with NUP98 rearrangement
+Acute myeloid leukemia with other defined genetic alterations
+Acute myeloid leukemia with RUNX1T3 (CBFA2T3):: GLIS2",Yes,New related term  New related term  New related term  New related term  New related term  New related term  New related term  New related term  New related term
+9871/3,Acute myeloid leukemia with CBFB rearrangement,Yes,New related term
+9876/3,Myelodysplastic/myeloproliferative neoplasm with neutrophilia,Yes,New related term
+9895/3,Acute myeloid leukemia post myelodysplastic-myeloproliferative neoplasm,Yes,New related term
+9897/3,"Acute myeloid leukemia with KMT2A rearrangement 
+Acute myeloid leukemia with KMT2A::MLLT3 or other exact fusion
+Acute myeloid leukemia with t(9;11)(p21.3; q23.3) or other exact balanced translocation",Yes,New related term  New related term  New related term
+9912/3,Acute myeloid leukemia with t(9;22)(q34;q11.2),Yes,New related term
+9920/3,"Acute myeloid leukemia post cytotoxic therapy
+Myeloid neoplasm post cytotoxic therapy
+Myelodysplastic/myeloproliferative neoplasm post cytotoxic therapy",Yes,New related term New related term  New related term
+9945/3,"Myelodysplastic chronic myelomonocytic leukemia
+Myeloproliferative chronic myelomonocytic leukemia",Yes,New related term  New related term
+9946/3,"JMML in children with CBL syndrome
+JMML in neurofibromatosis type 1 (NF1)
+JMML-like disorders in children with Noonan syndrome (NS)
+KRAS-mutated JMML
+NRAS-mutated JMML
+PTPN11-mutated JMML",Yes,New related term New related term New related term  New related term New related term New related term
+9966/3,"Chronic myelomonocytic leukemia with eosinophilia associated with t(5;12)
+Myeloid neoplasms associated with PDGFRB rearrangement",Yes,New related term
+9968/3,"Myeloid/lymphoid neoplasm with ETV6::ABL1 fusion
+Myeloid/lymphoid neoplasm with FLT3 rearrangement
+Myeloid/lymphoid neoplasm with other tyrosine kinase fusion genes",Yes,New related term  New related term  New related term
+9982/3,"MDS with low blasts and ring sideroblasts Myelodysplastic neoplasm with low blasts and SF3B1 mutation
+Myelodysplastic neoplasm with low blast count and SF3B1
+Myelodysplastic/myeloproliferative neoplasm with SF3B1 mutation and thrombocytosis",Yes,New related term New related term  New related term  New related term
+9983/3,"Childhood myelodysplastic neoplasm with excess blasts 
+Myelodysplastic neoplasm with increased blasts and fibrosis",Yes,New related term  New related term
+9985/3,"Myelodysplastic neoplasm, hypoplastic
+Myelodysplastic neoplasm with low blasts, NOS
+Myelodysplastic neoplasm with low blasts and multilineage dysplasia 
+Myelodysplastic neoplasm with multi-hit TP53 inactivation
+Myelodysplastic neoplasm with multi-hit TP53 inactivation",Yes,New related term New related term  New related term  New related term  New related term
+9986/3,Myelodysplastic syndrome with low blasts and 5q deletion,Yes,New related term
